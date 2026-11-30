@@ -1,0 +1,33 @@
+/* 和游戏同一套颜色：米色底 #F8F7F1、深绿 #345D46、木色 #8E7763 */
+:root {
+  --bg: #F8F7F1;
+  --ink: #1F2A22;
+  --accent: #345D46;
+  --wood: #8E7763;
+  --line: #E4E0D3;
+  --serif: "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 17px/1.6 var(--sans); }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 72px; }
+h1, h2, h3 { font-family: var(--serif); color: var(--accent); line-height: 1.2; }
+h1 { font-size: 40px; margin: 8px 0 4px; }
+h2 { font-size: 24px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); }
+h3 { font-size: 19px; margin: 28px 0 4px; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.crumb { margin: 0; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; }
+.crumb a { color: var(--wood); text-decoration: none; }
+.meta { color: var(--wood); font-size: 14px; margin-top: 0; }
+.contact { font-family: var(--serif); font-size: 24px; margin: 16px 0; }
+.foot { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; }
+.hero { display: flex; gap: 24px; align-items: center; }
+.hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 6px 20px rgba(52, 93, 70, .18); flex: none; }
+.hero h1 { margin: 0; }
+.tag { margin: 4px 0 0; color: var(--wood); }
+.shot { display: block; width: 260px; max-width: 70%; margin: 40px auto 8px; border-radius: 32px;
+        box-shadow: 0 20px 50px rgba(31, 42, 34, .16); }
+.links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+@media (max-width: 480px) { h1 { font-size: 32px; } .hero img { width: 88px; height: 88px; border-radius: 20px; } }
